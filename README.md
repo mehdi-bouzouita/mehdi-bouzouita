@@ -1,16 +1,124 @@
-## Hi there 👋
 
-<!--
-**mehdi-bouzouita/mehdi-bouzouita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Mehdi Bouzouita</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Bridging Business & Technology</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+IT Consulting • Business Analysis • Product & Project Management • Intelligent Automation
+</p>
+
+<p align="center">
+📍 Montréal, QC, Canada
+</p>
+
+---
+
+## About Me
+
+I have a background in Computer Science and Software Engineering at the Université du Québec à Montréal (UQAM), combined with 18 months of hands-on IT consulting experience.
+
+My professional interests lie at the intersection of business strategy, technology, process optimization and digital transformation.
+
+I am passionate about turning business challenges into practical, scalable and measurable technology solutions — from understanding business requirements to designing, implementing and maintaining systems.
+
+## Professional Experience
+
+### IT Consulting | ACB Développement Tunisie
+*Independent Consultant — June 2025 to December 2026*
+
+Designed, implemented and maintained a centralized operational management solution supporting the digital transformation of business processes.
+
+- Business requirements gathering and functional analysis
+- Business process modeling and optimization
+- Workflow design and platform configuration
+- REST API integration and webhook-based automation
+- Operational dashboards and KPI monitoring
+- Self-hosted automation infrastructure
+- Solution deployment and continuous improvement
+- Technical documentation and knowledge transfer
+
+## Core Competencies
+
+| Business & IT Consulting | Project & Product Management |
+| :--- | :--- |
+| Business requirements analysis | Agile & Scrum methodologies |
+| Business process modeling | Project planning |
+| Functional analysis | Stakeholder communication |
+| Digital transformation | Solution delivery |
+
+| Automation & Systems Integration | Data & Business Intelligence |
+| :--- | :--- |
+| Workflow automation | KPI design and monitoring |
+| REST APIs & Webhooks | Operational dashboards |
+| AI & LLM integration | Data analysis and reporting |
+| System integration | Performance measurement |
+
+## Technical Toolkit
+
+### Programming & Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B07219?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
+
+### Automation, Integration & AI
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-00796B?style=flat-square)
+![Webhooks](https://img.shields.io/badge/Webhooks-475569?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+
+### Data & Business Intelligence
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
+![KPI](https://img.shields.io/badge/KPI_Design-334155?style=flat-square)
+![Dashboards](https://img.shields.io/badge/Dashboards-2563EB?style=flat-square)
+
+### Infrastructure & Engineering
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-475569?style=flat-square)
+![UML](https://img.shields.io/badge/UML-64748B?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile-2563EB?style=flat-square)
+
+## Portfolio
+
+This portfolio is being developed around four main areas:
+
+- **Business & Digital Transformation** — Business analysis, process modeling and technology consulting.
+- **Process Automation** — Workflow automation, API integration and intelligent systems.
+- **Data & Business Intelligence** — Operational analytics, dashboards and performance indicators.
+- **Software Engineering & AI** — Application development, software architecture and AI-powered solutions.
+
+Professional demonstrations will use synthetic data and independently developed implementations to protect client confidentiality and intellectual property.
+
+## Education
+
+**Université du Québec à Montréal (UQAM)**  
+Bachelor's program in Computer Science and Software Engineering  
+Montréal, Canada
+
+## Languages
+
+| Language | Proficiency |
+| :--- | :--- |
+| French | Native |
+| English | Fluent |
+| Arabic | Native |
+| Spanish | Basic |
+
+---
+
+<p align="center">
+<i>Understanding business. Designing solutions. Delivering value.</i>
+</p>
