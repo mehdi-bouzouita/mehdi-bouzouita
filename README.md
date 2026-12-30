@@ -91,16 +91,30 @@ Designed, implemented and maintained a centralized operational management soluti
 ![UML](https://img.shields.io/badge/UML-64748B?style=flat-square)
 ![Agile](https://img.shields.io/badge/Agile-2563EB?style=flat-square)
 
-## Portfolio
 
-This portfolio is being developed around four main areas:
+## Featured Project
 
-- **Business & Digital Transformation** — Business analysis, process modeling and technology consulting.
-- **Process Automation** — Workflow automation, API integration and intelligent systems.
-- **Data & Business Intelligence** — Operational analytics, dashboards and performance indicators.
-- **Software Engineering & AI** — Application development, software architecture and AI-powered solutions.
+### Business Transformation Case Study
 
-Professional demonstrations will use synthetic data and independently developed implementations to protect client confidentiality and intellectual property.
+An independent professional case study demonstrating the digital transformation of a fictional technical services organization.
+
+| Domain | Deliverable |
+| :--- | :--- |
+| Business Analysis | Requirements, user stories & stakeholder analysis |
+| Process Modeling | AS-IS / TO-BE |
+| System Architecture | API integration & data modeling |
+| Automation | Flask, SQLite, n8n & Docker |
+| Business Intelligence | Interactive dashboard with 360 synthetic records |
+| Project Management | Roadmap, product backlog, RACI & risk management |
+
+**Results:** 8/8 recorded manual integration checks passed, including end-to-end duplicate event detection.
+
+[![Explore Case Study](https://img.shields.io/badge/Explore_Case_Study-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehdi-bouzouita/business-transformation-case-study)
+
+[![View Live Dashboard](https://img.shields.io/badge/View_Live_Dashboard-2563EB?style=for-the-badge&logoColor=white)](https://mehdi-bouzouita.github.io/business-transformation-case-study/05-business-intelligence/)
+
+All demonstrations use synthetic data and independent implementations to protect client confidentiality.
+
 
 ## Education
 
