@@ -92,28 +92,51 @@ Designed, implemented and maintained a centralized operational management soluti
 ![Agile](https://img.shields.io/badge/Agile-2563EB?style=flat-square)
 
 
-## Featured Project
+
+## Featured Projects
+
+### AnalystAI — AI Business Analyst Assistant
+
+An AI-powered business analysis workspace transforming natural language
+business needs into structured, traceable and actionable deliverables.
+
+- OpenAI integration with structured Pydantic outputs
+- Business requirements, user stories and MoSCoW prioritization
+- Deterministic quality checks and requirements traceability
+- Responsible AI and mandatory stakeholder review
+- Three interactive business scenarios and five export options
+- 85 automated tests and 95.9% measured local Python coverage
+- Docker, GitHub Actions CI/CD and automated security checks
+
+**Stack:** Python · Flask · OpenAI · Pydantic · JavaScript · Docker · Playwright
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-AnalystAI-3459B7?style=for-the-badge)](https://mehdi-bouzouita.github.io/ai-business-analyst-assistant/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-24292f?style=for-the-badge&logo=github)](https://github.com/mehdi-bouzouita/ai-business-analyst-assistant)
+
+---
 
 ### Business Transformation Case Study
 
-An independent professional case study demonstrating the digital transformation of a fictional technical services organization.
+An independent consulting case study demonstrating the digital
+transformation of a fictional technical services organization.
 
-| Domain | Deliverable |
-| :--- | :--- |
-| Business Analysis | Requirements, user stories & stakeholder analysis |
-| Process Modeling | AS-IS / TO-BE |
-| System Architecture | API integration & data modeling |
-| Automation | Flask, SQLite, n8n & Docker |
-| Business Intelligence | Interactive dashboard with 360 synthetic records |
-| Project Management | Roadmap, product backlog, RACI & risk management |
+- Business analysis and requirements engineering
+- AS-IS / TO-BE process modeling
+- System architecture and REST API integration
+- Workflow automation with n8n
+- Interactive BI dashboard with 360 synthetic records
+- Project roadmap, product backlog, RACI and risk management
 
-**Results:** 8/8 recorded manual integration checks passed, including end-to-end duplicate event detection.
+**Stack:** Python · Flask · SQLite · n8n · Docker · JavaScript
 
-[![Explore Case Study](https://img.shields.io/badge/Explore_Case_Study-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehdi-bouzouita/business-transformation-case-study)
+[![Explore Case Study](https://img.shields.io/badge/Explore_Case_Study-24292f?style=for-the-badge&logo=github)](https://github.com/mehdi-bouzouita/business-transformation-case-study)
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-2563EB?style=for-the-badge)](https://mehdi-bouzouita.github.io/business-transformation-case-study/05-business-intelligence/)
 
-[![View Live Dashboard](https://img.shields.io/badge/View_Live_Dashboard-2563EB?style=for-the-badge&logoColor=white)](https://mehdi-bouzouita.github.io/business-transformation-case-study/05-business-intelligence/)
+---
 
-All demonstrations use synthetic data and independent implementations to protect client confidentiality.
+Both projects are independent portfolio demonstrations using fictional
+business scenarios and synthetic data to protect client confidentiality.
+
 
 
 ## Education
